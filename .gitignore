@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Build / dist (PyInstaller)
+build/
+dist/
+
+# Secrets
+credentials.json
+
+# OS files
+.DS_Store
+Thumbs.db
